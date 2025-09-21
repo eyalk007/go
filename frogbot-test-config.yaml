@@ -1,0 +1,13 @@
+# Frogbot test configuration with fake secrets
+test_database:
+  host: localhost
+  username: frogbot_test_user
+  password: "frogbot_test_db_password_123"
+
+test_api_keys:
+  service_a: "frogbot-test-service-a-key-123456789"
+  service_b: "frogbot-test-service-b-secret-abcdefghij"
+
+test_tokens:
+  jwt_secret: "frogbot_test_jwt_secret_for_testing_only"
+  webhook_secret: "frogbot_test_webhook_secret_123456789"
